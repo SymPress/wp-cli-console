@@ -73,7 +73,7 @@ This package is licensed under `GPL-2.0-or-later`.
 ## Release archives
 
 The archive workflow and archive check use the reviewed reusable workflow commit
-`2ebe47e2bc6d402c172015b64c0f5a9f2bf0c322`. Releases install production Composer
+`98bb72150079a555ec9b08db3b2ccb721a44874c`. Releases install production Composer
 dependencies and include the artifact manifest and checksums. Tests, development
 documentation, QA configuration and coverage output are excluded. Source ZIPs
 also use `.gitattributes` export exclusions. Artifact attestation remains disabled.
